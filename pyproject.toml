@@ -1,6 +1,6 @@
 [project]
 name = "btb"
-version = "1.0.0"
+version = "1.2.0"
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.0",
